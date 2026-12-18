@@ -27,8 +27,6 @@ For this milestone I mainly worked on the electronics for my Hexabee. I got the 
 ### Challenges
 Getting the ultrasonic sensor to actually work was a pain because of a bunch of code conflicts with the existing hexapod library. Losing the wifi module was also annoying since I didn't expect it, and it took a while of testing with the multimeter before we just concluded it was an internal short. That also meant scrapping my original idea of pulling live weather data over wifi, so I had to pivot to the DHT11 sensor instead.
 
-### Next Step
-
 # First Milestone
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Yec_EKpSPK0?si=HAmwGK7f6RO3Eiup" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
