@@ -6,7 +6,7 @@ The Hexabee is a modified version of the Freenove Hexapod Robot. It is a six leg
 |:--:|:--:|:--:|:--:|
 | Alice L. | Lynbrook High School | TBD | Incoming Sophmore
 
-![Headstone Image](BlueStampProjectPic.jpg)
+<img src="BlueStampProjectPic.jpg" width="300" alt="Headstone Image">
   
 # Final Milestone
 
